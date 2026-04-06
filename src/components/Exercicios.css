@@ -1,0 +1,48 @@
+/* Estilos globais para os componentes de exercícios */
+
+.exercicio {
+    margin: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #fafafa;
+}
+
+.exercicio h2 {
+    color: #333;
+    margin-top: 0;
+}
+
+.exercicio button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.exercicio button:hover {
+    background-color: #0056b3;
+}
+
+.exercicio input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin: 5px;
+}
+
+.exercicio ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.exercicio li {
+    background-color: #fff;
+    margin: 5px 0;
+    padding: 8px;
+    border-radius: 4px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
